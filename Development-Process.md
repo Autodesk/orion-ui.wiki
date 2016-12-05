@@ -15,7 +15,7 @@ Before each milestone we will prioritize features and bugs. Bugs are assigned th
 ## Definition of Done
 
 * [ ] Test Plan described
-* [ ] Key board accessible
+* [ ] Keyboard accessible
 * [ ] Screen reader accessible
 * [ ] Release notes updated
 
