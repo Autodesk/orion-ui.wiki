@@ -14,7 +14,7 @@ These controls are not part of Bootstrap or any of the popular UI frameworks, th
 Since this project is new we'll need to get all the various systems up and running so that we can release smoothly. This includes CI/CD, Test Automation, and release management.
 
 * [ ] Visual Regression Testing
-* [ ] Unit Testing on Pull Request
+* [x] Unit Testing on Pull Request
 * [ ] Snapshot Builds on Pull Request
 * [ ] Pre-release publish to npm
 * [ ] Automated Code Quality & Linting
