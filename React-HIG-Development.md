@@ -10,7 +10,7 @@ Package: https://github.com/Autodesk/orion-ui/tree/master/packages/react-hig
 
 Every story should fall into one of the following buckets:
 
-* [Adapting hig.web component to React component]
+* [[Adapting hig.web component to React component]]
 
 ## Deployment
 
